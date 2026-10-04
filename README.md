@@ -186,7 +186,6 @@ What I installed in my iPadOS
 #### Notability 📱 💻
  -Combine handwriting, photos and typing in a single note to bring your projects to life.
 #### XMind
-#### Microsoft OneNote 📱 💻
 #### Paper by WeTransfer
 #### Chartistic
 #### Shapr 3D CAD modeling
