@@ -125,8 +125,6 @@ What I installed in my iPadOS
 ### Lifestyle
 
 #### Pinterest
-#### iF DESIGN
- -The iF Product Design Award was introduced in 1954 and is annually conferred by the iF International Forum Design.
 
 ### Magazines & Newspapers
 
