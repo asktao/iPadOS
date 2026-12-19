@@ -204,8 +204,6 @@ What I installed in my iPadOS
 #### Pleco Chinese Dictionary
 #### Yunzhang calligraphy
 #### Mactracker
-#### Pantone Connect
- -Pantone Connect is a new powerful platform that lets designers access Pantone Color Libraries, color values.
 
 ### Utilities
 
